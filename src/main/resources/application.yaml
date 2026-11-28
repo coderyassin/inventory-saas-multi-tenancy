@@ -63,6 +63,14 @@ spring:
     schemas: public
     table: flyway_schema_history
 
+eureka:
+  client:
+    enabled: true
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: https://${EUREKA_USER}:${EUREKA_PASSWORD}@peer1:8761/eureka/,https://${EUREKA_USER}:${EUREKA_PASSWORD}@peer2:8762/eureka/,https://${EUREKA_USER}:${EUREKA_PASSWORD}@peer3:8763/eureka/
+
 # Springdoc Configuration
 springdoc:
   default-produces-media-type: application/json
