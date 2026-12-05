@@ -76,6 +76,7 @@ public class SecurityConfig {
         configuration.setAllowedOrigins(List.of(
                 "http://localhost:4200",
                 "http://localhost:8285",
+                "http://192.168.11.110:8285",
                 "https://inventory-saas.com"
         ));
 
