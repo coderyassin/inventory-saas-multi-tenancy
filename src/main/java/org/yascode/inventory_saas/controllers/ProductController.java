@@ -12,7 +12,7 @@ import org.yascode.inventory_saas.responses.ProductResponse;
 import org.yascode.inventory_saas.services.ProductService;
 
 @RestController
-@RequestMapping("/api/v1/products")
+@RequestMapping("//products")
 @RequiredArgsConstructor
 @Tag(name = "Product", description = "Product API")
 public class ProductController {

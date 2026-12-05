@@ -12,7 +12,7 @@ import org.yascode.inventory_saas.responses.StockMvtResponse;
 import org.yascode.inventory_saas.services.StockMvtService;
 
 @RestController
-@RequestMapping("/api/v1/stocks")
+@RequestMapping("/stocks")
 @RequiredArgsConstructor
 @Tag(name = "Stock Mvt", description = "Stock Mvt API")
 public class StockMvtController {

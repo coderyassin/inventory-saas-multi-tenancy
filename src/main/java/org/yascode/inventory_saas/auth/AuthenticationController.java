@@ -14,7 +14,7 @@ import org.yascode.inventory_saas.requests.RegisterTenantRequest;
 import org.yascode.inventory_saas.services.TenantService;
 
 @RestController
-@RequestMapping("/api/v1/auth")
+@RequestMapping("/auth")
 @RequiredArgsConstructor
 public class AuthenticationController {
 

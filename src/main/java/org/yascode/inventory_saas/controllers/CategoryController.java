@@ -12,7 +12,7 @@ import org.yascode.inventory_saas.responses.CategoryResponse;
 import org.yascode.inventory_saas.services.CategoryService;
 
 @RestController
-@RequestMapping("/api/v1/categories")
+@RequestMapping("/categories")
 @RequiredArgsConstructor
 @Tag(name = "Category", description = "Category API")
 public class CategoryController {

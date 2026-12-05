@@ -127,10 +127,16 @@ logging:
     org.yascode.inventory_saas: DEBUG
     org.hibernate.SQL: DEBUG
     org.hibernate.orm.jdbc.bind: TRACE
+    org.springframework.security: TRACE
+    org.springframework.security.web: TRACE
+    org.springframework.security.authentication: TRACE
+    org.springframework.security.authorization: TRACE
+    org.springframework.security.oauth2: DEBUG
 
 app:
   analytics:
     outbox:
+      enabled: true
       fixed-delay: 2000
   jwt:
     private-key-path: ${JWT_PRIVATE_KEY_PATH:certs/private_key.pem}
