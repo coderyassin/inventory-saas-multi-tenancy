@@ -8,7 +8,7 @@ import org.yascode.inventory_saas.responses.TenantResponse;
 import org.yascode.inventory_saas.services.TenantService;
 
 @RestController
-@RequestMapping("/api/v1/tenants")
+@RequestMapping("/tenants")
 @RequiredArgsConstructor
 public class TenantController {
 

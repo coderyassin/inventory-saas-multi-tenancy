@@ -12,7 +12,7 @@ import org.yascode.inventory_saas.responses.UserResponse;
 import org.yascode.inventory_saas.services.UserService;
 
 @RestController
-@RequestMapping("/api/v1/users")
+@RequestMapping("/users")
 @RequiredArgsConstructor
 public class UserController {
 
